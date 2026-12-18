@@ -1,0 +1,7 @@
+{
+  "name": "schedule-watcher",
+  "owner": { "name": "Kullorsuaq" },
+  "plugins": [
+    { "name": "schedule-watcher", "source": "./", "description": "계획서와 git 기록을 읽고 마감까지 일정 보고서를 써 주는 일정 감시 에이전트" }
+  ]
+}
